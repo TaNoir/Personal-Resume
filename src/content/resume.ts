@@ -70,6 +70,12 @@ export const resume = {
   },
   certificates: [
     {
+      name: "Cybersecurity",
+      date: "2026-12-16",
+      label: "Dec 16, 2026",
+      file: "/certs/cybersecurity.pdf",
+    },
+    {
       name: "Network Security",
       date: "2026-07-15",
       label: "Jul 15, 2026",
