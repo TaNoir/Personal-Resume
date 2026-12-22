@@ -1,0 +1,86 @@
+<!doctype html>
+<!-- Source of public/evander-amorcillo-resume.pdf. Edit this, then print it to
+     PDF from Chrome or Edge (A4, no headers and footers) over the old file. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Evander Harold S. Amorcillo - Resume</title>
+<style>
+  @page { size: A4; margin: 15mm 17mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 10pt/1.45 "Segoe UI", Arial, sans-serif; color: #1b1d22; }
+  a { color: inherit; text-decoration: none; }
+  h1 { font-size: 23pt; line-height: 1.1; font-weight: 700; letter-spacing: -0.01em; }
+  .role { margin-top: 1mm; font-size: 11.5pt; color: #2453b8; font-weight: 600; }
+  .contact { margin-top: 2mm; color: #474b55; font-size: 9.5pt; }
+  h2 { margin: 5.5mm 0 2mm; padding-bottom: 0.8mm; border-bottom: 0.3mm solid #b9c0cf; font-size: 11pt; font-weight: 700; color: #2453b8; }
+  .item { break-inside: avoid; }
+  .item + .item { margin-top: 3.2mm; }
+  .line { display: flex; justify-content: space-between; gap: 6mm; }
+  .line > :last-child { white-space: nowrap; color: #474b55; }
+  h3 { font-size: 10.5pt; font-weight: 700; }
+  h3 a { font-weight: 400; color: #474b55; }
+  .tech { color: #474b55; font-size: 9.5pt; }
+  ul { margin: 0.8mm 0 0 4.5mm; }
+  li { margin-top: 0.5mm; }
+  .skills div { margin-top: 0.8mm; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Evander Harold S. Amorcillo</h1>
+  <p class="role">Software Developer</p>
+  <p class="contact">Davao City, Philippines | <a href="mailto:evanderamorcillo@gmail.com">evanderamorcillo@gmail.com</a> | <a href="https://amorcillo.vercel.app">amorcillo.vercel.app</a><br>
+  <a href="https://github.com/TaNoir">github.com/TaNoir</a> | <a href="https://www.linkedin.com/in/evander-harold-amorcillo-183a77381/">linkedin.com/in/evander-harold-amorcillo-183a77381</a></p>
+</header>
+
+<h2>Summary</h2>
+<p>4th-year BS Information Technology student who builds web apps across the whole stack, from the interface down to the database. Holds four Certiport IT Specialist certifications, in cybersecurity, network security, networking and databases. Open to work.</p>
+
+<h2>Projects</h2>
+<div class="item">
+  <div class="line"><h3>MobileOps Connect <a href="https://moppscon.runasp.net/">| moppscon.runasp.net</a></h3><span>2025</span></div>
+  <p class="tech">C#, ASP.NET Core MVC, SQL Server, SignalR, Tailwind CSS, PWA</p>
+  <ul>
+    <li>ERP web app covering warehouse stock, purchase orders, payroll, accounting and leave requests.</li>
+    <li>Role-based access controls what each user can reach, and payroll produces PDF payslips.</li>
+    <li>Stock changes reach every user live, and the app is installable with push notifications.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><h3>Kadr <a href="https://kadrph.vercel.app/">| kadrph.vercel.app</a></h3><span>2026</span></div>
+  <p class="tech">JavaScript, Node.js, Google Gemini, Canvas API, IndexedDB, PWA</p>
+  <ul>
+    <li>Photo app that uses Google Gemini to find the strongest crop in a picture, then finishes it with looks and borders and exports at full resolution.</li>
+    <li>Written in plain JavaScript with no dependencies, and installable as an app.</li>
+    <li>AI scans are limited to the owner. Guests can crop by hand or try the demos, and their photos never leave the device.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="line"><h3>Portfolio site <a href="https://amorcillo.vercel.app">| amorcillo.vercel.app</a></h3><span>2026</span></div>
+  <p class="tech">Next.js, React, TypeScript, Tailwind CSS, Redis, Vitest</p>
+  <ul>
+    <li>Shared pixel wall that all visitors draw on together, saved in Redis.</li>
+    <li>Animated sky banner that follows Davao's real weather, time of day and moon phase.</li>
+  </ul>
+</div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <div><b>Languages:</b> TypeScript, JavaScript, Python, Java, C#, C++, Rust, PHP, PowerShell</div>
+  <div><b>Frontend:</b> HTML, CSS, React, Next.js, Svelte, Tailwind CSS, Bootstrap, Canvas API, PWA</div>
+  <div><b>Backend:</b> Node.js, Laravel, ASP.NET, Entity Framework Core, SignalR, Supabase, REST API, Google Gemini</div>
+  <div><b>Databases:</b> MySQL, PostgreSQL, SQL Server, SQLite, Neon, IndexedDB</div>
+  <div><b>Tools:</b> Git, GitHub, Vercel, Render, VS Code, Visual Studio, xUnit</div>
+</div>
+
+<h2>Certifications</h2>
+<div class="line"><span><b>IT Specialist: Cybersecurity</b>, Certiport</span><span>Dec 2026</span></div>
+<div class="line"><span><b>IT Specialist: Network Security</b>, Certiport</span><span>Jul 2026</span></div>
+<div class="line"><span><b>IT Specialist: Networking</b>, Certiport</span><span>Dec 2025</span></div>
+<div class="line"><span><b>IT Specialist: Databases</b>, Certiport</span><span>Oct 2025</span></div>
+
+<h2>Education</h2>
+<div class="line"><span><b>BS Information Technology</b>, University of Mindanao</span><span>4th year</span></div>
+</body>
+</html>

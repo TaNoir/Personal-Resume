@@ -95,6 +95,8 @@ export const resume = {
     },
   ],
   certIssuer: "Certiport IT Specialist",
+  // Made from docs/cv.html, which has to be updated by hand when this file changes.
+  cv: "/evander-amorcillo-resume.pdf",
   emails: [
     { label: "personal", address: "evanderamorcillo@gmail.com" },
     { label: "school", address: "e.amorcillo.543871@umindanao.edu.ph" },

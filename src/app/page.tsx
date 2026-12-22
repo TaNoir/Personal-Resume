@@ -102,6 +102,9 @@ export default async function Home() {
             <a className="btn btn-solid" href={`mailto:${resume.emails[0].address}`}>
               Say hi <Arrow />
             </a>
+            <a className="btn" href={resume.cv} target="_blank" rel="noreferrer">
+              Resume <Arrow />
+            </a>
             {resume.links.map((l) => (
               <a key={l.label} className="btn" href={l.href} target="_blank" rel="noreferrer">
                 {l.label} <Arrow />
