@@ -1408,7 +1408,7 @@ footer {
     width: 100%;
   }
 
-  /* A narrower gap lets the school address fit on one line on most phones. */
+  /* A narrower gap lets the email address fit on one line on most phones. */
   .row {
     column-gap: 0.75rem;
   }

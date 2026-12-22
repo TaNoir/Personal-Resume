@@ -103,7 +103,7 @@ export function run(input: string, ctx: Ctx): Result {
       );
     case "contact":
       return say(
-        ...resume.emails.map((e) => `${e.label.padEnd(10)}${e.address}`),
+        `${"email".padEnd(10)}${resume.email}`,
         ...resume.links.map((l) => `${l.label.toLowerCase().padEnd(10)}${bare(l.href)}`),
       );
     case "weather":

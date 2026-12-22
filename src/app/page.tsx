@@ -31,7 +31,7 @@ function Arrow() {
 export default async function Home() {
   const project = resume.projects[0];
   const edu = resume.education;
-  const github = resume.links[0];
+  const [github, linkedin] = resume.links;
   const [graph, languages, lastPush] = await Promise.all([
     getContributions(github.handle),
     getLanguages(github.handle),
@@ -99,7 +99,7 @@ export default async function Home() {
             . I&apos;m based in <span className="tag">{resume.location}</span> and open to work.
           </p>
           <div className="actions">
-            <a className="btn btn-solid" href={`mailto:${resume.emails[0].address}`}>
+            <a className="btn btn-solid" href={`mailto:${resume.email}`}>
               Say hi <Arrow />
             </a>
             <a className="btn" href={resume.cv} target="_blank" rel="noreferrer">
@@ -278,31 +278,36 @@ export default async function Home() {
         <section id="contact">
           <h2 className="head">contact</h2>
           <ul className="rows">
-            {resume.emails.map((e) => (
-              <li key={e.address}>
-                <div className="row">
-                  <span className="reach">
-                    <span className="reach-label">{e.label}</span>
-                    <a href={`mailto:${e.address}`}>
-                      {e.address.split("@")[0]}
-                      <wbr />@{e.address.split("@")[1]}
-                    </a>
-                  </span>
-                  <CopyButton value={e.address} label={`${e.label} email`} />
-                </div>
-              </li>
-            ))}
-            {resume.links.map((l) => (
-              <li key={l.label}>
-                <a className="row" href={l.href} target="_blank" rel="noreferrer">
-                  <span className="reach">
-                    <span className="reach-label">{l.label}</span>
-                    {l.handle}
-                  </span>
-                  <Arrow />
-                </a>
-              </li>
-            ))}
+            <li>
+              <div className="row">
+                <span className="reach">
+                  <span className="reach-label">email</span>
+                  <a href={`mailto:${resume.email}`}>
+                    {resume.email.split("@")[0]}
+                    <wbr />@{resume.email.split("@")[1]}
+                  </a>
+                </span>
+                <CopyButton value={resume.email} label="email" />
+              </div>
+            </li>
+            <li>
+              <a className="row" href={linkedin.href} target="_blank" rel="noreferrer">
+                <span className="reach">
+                  <span className="reach-label">{linkedin.label}</span>
+                  {linkedin.handle}
+                </span>
+                <Arrow />
+              </a>
+            </li>
+            <li>
+              <a className="row" href={resume.cv} target="_blank" rel="noreferrer">
+                <span className="reach">
+                  <span className="reach-label">Resume</span>
+                  One-page PDF
+                </span>
+                <Arrow />
+              </a>
+            </li>
           </ul>
         </section>
       </main>
